@@ -1,1 +1,1 @@
-[Architecture Decsision Records](https://adr.github.io/) for Wolframite. See sub-pages for the individual records.
+[Architecture Decsision Records](https://adr.github.io/) (ADRs) for Wolframite. See sub-pages for the individual records.
