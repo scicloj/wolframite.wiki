@@ -1,3 +1,5 @@
+# Very brief intro: what is Wolfram and Wolframite?
+
 # Motivating examples
 
 * Dog detection
