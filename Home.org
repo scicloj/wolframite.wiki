@@ -1,5 +1,7 @@
 * Development notes
 
+WIP: [[reClojure Talk]]
+
 ** Proposal
 'What are you wanting to achieve with this funding?'
 
