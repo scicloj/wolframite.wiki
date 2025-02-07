@@ -1,4 +1,26 @@
-_Talk goal: motivate people to go and play with Wolframite and get other people to do so._
+
+# [temp] What do we want to achieve with this talk?
+- introduce Wolframite (spread the word!)
+  - motivate why it exists
+- get people to try it (request feedback)
+  - motivate 'why people should use Wolframite?'
+- lower the barrier to entry
+- overview the docs!
+- remind people that it's free for developers
+- tell people to get in touch (in breaks etc. - wear something distinctive...)
+- end with 'call to action'
+  - follow the quickstart in the docs
+  - join the Wolframite channels
+
+# Homework:
+- Draft talk?
+- get administrator privilege on zulip
+- message people on zulip
+
+
+
+***
+
 
 # Very brief intro: what is Wolfram and Wolframite?
 
