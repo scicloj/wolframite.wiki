@@ -13,9 +13,9 @@
   - join the Wolframite channels
 
 # Homework:
-- Draft talk?
-- get administrator privilege on zulip
-- message people on zulip
+- Draft talk? (nope! - try again)
+- get administrator privilege on zulip (messaged Daniel - waiting...; change the name to Wolframite)
+- message people on zulip 
 
 
 
