@@ -15,7 +15,10 @@
 # Homework:
 - Draft talk? (nope! - try again)
 - get administrator privilege on zulip (messaged Daniel - waiting...; change the name to Wolframite)
-- message people on zulip 
+- Announce Wolframite on zulip:
+
+> We are happy to announce [release of Wolframite 1.0](https://github.com/scicloj/wolframite/), which allows you to call [Wolfram Mathematica](https://www.wolfram.com/mathematica/), the arguably the world’s most powerful...as our beloved Clojure data, with all the power that this enables.
+> We have [extensive documentation, with a quick start](https://scicloj.github.io/wolframite/), deep dives, and tutorials.
 
 
 
