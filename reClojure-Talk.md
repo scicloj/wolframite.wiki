@@ -21,6 +21,8 @@
 > 
 > We have [extensive documentation](https://scicloj.github.io/wolframite/), with a
 [quick start](https://scicloj.github.io/wolframite/quickstart.html), deep dives, and tutorials.
+>
+> Please [let us know](https://clojurians.zulipchat.com/#narrow/channel/313853-wolfram-clojure-bridge)  how you get on!
 
 
 
