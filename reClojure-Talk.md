@@ -19,7 +19,8 @@
 
 > We are happy to announce the [release of Wolframite 1.0](https://github.com/scicloj/wolframite/), which allows you to call [Wolfram Mathematica](https://www.wolfram.com/mathematica/), arguably the world’s most powerful integrated tool for numerical computation, symbolic mathematics, optimization, and visualization, from Clojure, and integrate it thus into your data processing and scientific pipelines. Moreover, you can write Wolfram expressions as our beloved Clojure data, with all the power that this enables.
 > 
-> We have [extensive documentation, with a quick start](https://scicloj.github.io/wolframite/), deep dives, and tutorials.
+> We have [extensive documentation](https://scicloj.github.io/wolframite/), with a
+[quick start](https://scicloj.github.io/wolframite/quickstart.html), deep dives, and tutorials.
 
 
 
