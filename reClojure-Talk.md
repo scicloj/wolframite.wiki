@@ -24,6 +24,14 @@
 >
 > Please [let us know](https://clojurians.zulipchat.com/#narrow/channel/313853-wolfram-clojure-bridge)  how you get on!
 
+# Synopsis
+
+Title: _Wolframite: Bringing computational intelligence to Clojure_
+
+First and foremost, we motivate the Clojure-Wolfram bridge and provide a comprehensive demonstration of how one might use the new library in practice: whether you're an everyday programmer, who just wants to edit a video, or a seasoned scientist, who wants to test quantum physics.
+Wolframite aims not only to empower programmers but also a large section of the numerical scientific community who rely on tools like Wolfram/Mathematica. Inevitably, tools like Wolfram still need to integrate with the wider world. Wolframite's Clojure provides them with a well designed, more comfortable general language and allows the user to leverage powerful Scicloj libraries for data processing, computation and visualization.
+
+In short, we want to summarize modern scientific Clojure and introduce you to Wolframite 1.0, a tool that combines the best of your favourite general purpose programming language with an unparalleled computational kernel. Wolframite and Scicloj are now ready for adoption and discussion: leaving plenty of room for questions since, as we all know, iron sharpens iron.
 
 
 ***
