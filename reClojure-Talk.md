@@ -41,7 +41,7 @@ In short, we want to summarize modern scientific Clojure and introduce you to Wo
 
 Welcome ...., who are we ....
 
-We want to introduce you to Wolframite 1.0, a new library (based on an older one), which enables you to leverage the Wolfram Engine for computation from Clojure, using Clojure data in and out. You get an incredible breadth of computational capabilities, and a huge built-in knowledgbase, at your fingertips. And if you are a scientist, you gain the ability to use the tool you already know, Wolfram, from a powerful, general purpose programming language, which makes pre-processing data and integrating with anything much simpler.
+We want to introduce you to Wolframite 1.0, a new library (based on an older one), which enables you to leverage the Wolfram Engine for computation from Clojure, using Clojure data in and out. You get an incredible breadth of computational capabilities, and a huge built-in knowledgbase, at your fingertips. And if you are a scientist, you gain the ability to use the tool you already know, Wolfram, from a powerful, general purpose programming language, which makes pre-processing data and building complete data analysis pipeline much more simple and convenient.
 
 Who here has used Wolfram, or its earlier incarnation Mathematice? Or possibly the online Wolfram Alpha?
 
@@ -51,6 +51,8 @@ Let's have a look at what Wolfram and Wolframite may do for you.
 
 ## Superpowers for programmers
 
+_Essentially repeat Jakub's lightning talk_
+
 * Dog detection
 * Path through EU capitals
 * Something about doing math(???)
@@ -59,6 +61,20 @@ Let's have a look at what Wolfram and Wolframite may do for you.
 
 _What can you do with Wolframite that you can't w/ Wolfram alone?_
 
+**TBD**
+
 # Brief overview of Wolframite
+
+**TBD**
+
+A quick demo, followed by an explanation of key functions in `api.v1`
+
+* `wl/start!`
+* `wl/->clj` for porting Wolfram examples from the web to Wolframite
+* `wl/eval`
+* `wl/help!` and clojure.repl/doc etc.
+
+
+## An overview of Wolframite docs
 
 # Q&A
