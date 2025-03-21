@@ -39,14 +39,21 @@ In short, we want to summarize modern scientific Clojure and introduce you to Wo
 
 # Very brief intro: what is Wolfram and Wolframite?
 
-# Motivating examples
+Welcome ...., who are we ....
+
+We want to introduce you to Wolframite 1.0, a new library (based on an older one), which enables you to leverage the Wolfram Engine for computation from Clojure, using Clojure data in and out. You get an incredible breadth of computational capabilities, and a huge built-in knowledgbase, at your fingertips. And if you are a scientist, you gain the ability to use the tool you already know, Wolfram, from a powerful, general purpose programming language, which makes pre-processing data and integrating with anything much simpler.
+
+Who here has used Wolfram, or its earlier incarnation Mathematice? Or possibly the online Wolfram Alpha?
+
+Let's have a look at what Wolfram and Wolframite may do for you.
+
+# Motivating examples: Why should you care?
 
 ## Superpowers for programmers
 
 * Dog detection
 * Path through EU capitals
-* Something about doing math
-* ...
+* Something about doing math(???)
 
 ## Superpowers for scientists
 
