@@ -74,7 +74,17 @@ A quick demo, followed by an explanation of key functions in `api.v1`
 * `wl/eval`
 * `wl/help!` and clojure.repl/doc etc.
 
+and how `wolframite.wolfram` alias `w` maps to Wolfram constructs.
+
+Q: What about displaying graphics?
+
 
 ## An overview of Wolframite docs
+
+We could just show https://scicloj.github.io/wolframite/ and go through the left-side ToC, explaining what it useful when.
+
+# **TODO**
+
+> We prommised that with Wolframite, scientist may "leverage powerful Scicloj libraries for data processing, computation and visualization" - so perhaps we should demonstrate such an integration too?
 
 # Q&A
